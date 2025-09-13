@@ -1,0 +1,9 @@
+testAPIs:
+  candlestick_api:
+    url: "${api_hosts.demo_host}/public/get-candlestick"
+    method: "GET"
+    headers:
+      Content-Type: "application/json"
+
+
+# https://{URL}/public/get-candlestick?instrument_name=BTCUSD-PERP&timeframe=M5

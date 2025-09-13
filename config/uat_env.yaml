@@ -1,0 +1,13 @@
+api_hosts:
+  demo_host: "https://uat-api.3ona.co/exchange/v1"
+
+web_socket:
+  demo_host: "wss://uat-stream.3ona.co/exchange/v1/market"
+
+
+logging:
+  level: "INFO"
+  file: "logs/test.log"
+  console: true
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"

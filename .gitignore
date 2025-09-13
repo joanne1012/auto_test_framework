@@ -1,0 +1,9 @@
+/.venv/
+/reports/
+/.idea/
+/.vscode/
+/.pytest_cache/
+/.coverage
+.coverage.*
+*.output
+*.pyc

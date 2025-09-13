@@ -1,0 +1,6 @@
+api_hosts:
+  demo_host: "https://api.crypto.com/exchange/v1"
+
+web_socket:
+  demo_host: "wss://stream.crypto.com/exchange/v1/market"
+
